@@ -4,4 +4,3 @@
 - [[Features]]
 - [[MVP]]
 - [[Timeline-&-Milestones]]
-- [[Design-&-Diagrams]]
