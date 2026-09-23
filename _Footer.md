@@ -1,0 +1,1 @@
+This wiki is part of the **Vok** project (Divide-By-Zero-Solutions). Track progress on the [Issues](https://github.com/Divide-By-Zero-Solutions/Vok/issues) page — every feature has subtasks and acceptance criteria.
